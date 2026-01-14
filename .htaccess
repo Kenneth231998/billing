@@ -1,0 +1,21 @@
+# ISP Billing System .htaccess
+
+# Allow all access (required for XAMPP)
+Require all granted
+
+# Set default index file
+DirectoryIndex index.php login.php
+
+# Enable directory listing if no index file
+Options +Indexes
+
+# Enable rewrite engine
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    # Redirect root to login
+    RewriteRule ^$ login.php [L]
+</IfModule>
+
+# Set default charset
+AddDefaultCharset UTF-8
+

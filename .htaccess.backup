@@ -1,0 +1,14 @@
+# ISP Billing System .htaccess (Simple version for troubleshooting)
+
+# If you still get forbidden errors, try renaming this file to .htaccess
+# and delete the original .htaccess file
+
+# Minimal configuration - just allow access
+Options +Indexes +FollowSymLinks
+
+# Set default index
+DirectoryIndex index.php login.php
+
+# Allow all
+Require all granted
+
